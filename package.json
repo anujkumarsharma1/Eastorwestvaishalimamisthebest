@@ -1,0 +1,27 @@
+{
+  "name": "mission-pathfinder",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest",
+    "framer-motion": "latest",
+    "react-countup": "latest",
+    "react-type-animation": "latest",
+    "@studio-freight/lenis": "latest",
+    "lottie-react": "latest",
+    "canvas-confetti": "latest",
+    "clsx": "latest",
+    "tailwind-merge": "latest"
+  },
+  "devDependencies": {}
+}
